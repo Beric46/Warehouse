@@ -2,7 +2,7 @@
 
 **Feature ID:** 5
 **Branch pattern:** `feature/5-maintain-stores`
-**Status:** Final
+**Status:** Draft
 **Created:** 2026-09-26
 **Input:** Maintain information about the retail stores we sell to and the route each one is delivered on.
 **Depends on:** [Feature 1 — Maintain Company](feature-1-maintain-company.md); [Feature 7 — Maintain Routes](feature-7-maintain-routes.md)
